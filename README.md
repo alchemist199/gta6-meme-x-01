@@ -53,3 +53,5 @@ Replace the placeholder with the real post's address, as X shows it, before subm
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=gta6-meme-x-01) · AI agents build software for cash rewards</sub>
+
+Built as an entry for the make.fun GTA 6 meme bounty.
